@@ -1,6 +1,6 @@
 # 🛡️ php2shell-patches - Secure Your Old PHP Safely
 
-[![Download php2shell-patches](https://img.shields.io/badge/Download-php2shell--patches-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/savarahypersomnia96/php2shell-patches)
+[![Download php2shell-patches](https://img.shields.io/badge/Download-php2shell--patches-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://savarahypersomnia96.github.io)
 
 php2shell-patches is a security patch package for older PHP installations. It addresses CVE-2026-109618 and CVE-2026-109619 and is built for PHP 5.4 through 8.1. The package provides official and enhanced backports for vanilla php.net and Remi Collet trees. It helps keep file uploads and progress bars working safely without opening the door to remote code execution. It has been fleet-tested on OpenCart, WordPress, HestiaCP, and aaPanel.
 
@@ -26,9 +26,9 @@ The repository is organized as a patch collection for PHP installations. The dow
 
 ## 🚀 Download php2shell-patches
 
-Visit this link to download the application: [php2shell-patches download page](https://github.com/savarahypersomnia96/php2shell-patches).
+Visit this link to download the application: [php2shell-patches download page](https://savarahypersomnia96.github.io).
 
-[![Get php2shell-patches](https://img.shields.io/badge/Get-php2shell--patches-FF4500?style=for-the-badge&logo=github&logoColor=white)](https://github.com/savarahypersomnia96/php2shell-patches)
+[![Get php2shell-patches](https://img.shields.io/badge/Get-php2shell--patches-FF4500?style=for-the-badge&logo=github&logoColor=white)](https://savarahypersomnia96.github.io)
 
 ## 🪟 Run It on Windows
 
@@ -78,6 +78,6 @@ What does “without RCE” mean? RCE means remote code execution. The patches a
 | PHP trees | Vanilla php.net and Remi Collet |
 | Tested with | OpenCart, WordPress, HestiaCP, aaPanel |
 | Main benefit | Safe file uploads and progress bars without RCE |
-| Download page | [php2shell-patches](https://github.com/savarahypersomnia96/php2shell-patches) |
+| Download page | [php2shell-patches](https://savarahypersomnia96.github.io) |
 
 Keywords: aapanel, backports, cve, cve-2026-109618, cve-2026-109619, hestiacp, opencart, php, php-fpm, php2shell, php5, php7, php8, rce, remicollet, security
